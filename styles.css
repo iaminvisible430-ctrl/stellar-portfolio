@@ -1,0 +1,31 @@
+:root{--blue:#2230c9;--paper:#f4f6ff;--ink:#0d1240;--sun:#ffd23f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:1.0625rem/1.6 'Instrument Sans',system-ui,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid #ff6b4a;outline-offset:4px}
+h1,h2,h3,.big{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05}
+.hero,section,footer{padding:clamp(1.5rem,6vw,6rem)}
+.hero{min-height:100svh;background:var(--blue);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
+nav{display:flex;gap:2rem;justify-content:flex-end}
+nav a{text-underline-offset:6px;text-decoration-color:var(--sun)}
+h1{font-size:clamp(4rem,17vw,16rem);font-weight:800;line-height:.88;letter-spacing:-.03em;color:var(--sun);overflow-wrap:anywhere}
+.word{display:block}
+.word span{display:inline-block;transition:font-variation-settings .15s}
+.hero p{max-width:32ch;font-size:clamp(1.2rem,2.4vw,1.8rem);line-height:1.35}
+h2{font-size:clamp(2rem,5vw,3.5rem);margin-bottom:2rem}
+.project{display:grid;grid-template-columns:1fr 1fr;background:var(--c);border-radius:2rem;overflow:hidden;margin-bottom:1.5rem;text-decoration:none;min-height:20rem}
+.project>div:first-child{padding:clamp(1.5rem,4vw,3rem);align-self:end}
+h3{font-size:clamp(2.2rem,5vw,4rem);margin-bottom:.75rem}
+.project p{max-width:36ch}
+.art{background:radial-gradient(circle at 50% 50%,var(--ink) 0 22%,transparent 22.3%),repeating-radial-gradient(circle at 100% 100%,transparent 0 28px,var(--paper) 28px 42px);transition:transform .5s}
+.project:nth-child(2) .art{background:repeating-linear-gradient(45deg,var(--ink) 0 18px,transparent 18px 54px)}
+.project:nth-child(3) .art{background:conic-gradient(var(--blue) 25%,transparent 0 50%,var(--blue) 0 75%,transparent 0) 0 0/96px 96px}
+a.project:hover .art{transform:scale(1.08)}
+.big{font-size:clamp(1.6rem,3.5vw,2.8rem);max-width:28ch;line-height:1.2}
+ul{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;margin-top:2rem}
+li{border:2px solid var(--blue);border-radius:99px;padding:.4rem 1.1rem}
+footer{background:var(--ink);color:var(--paper)}
+.button{display:inline-block;background:var(--sun);color:var(--ink);padding:1rem 1.75rem;border-radius:99px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+#links{display:flex;gap:1.5rem;margin-top:3rem}
+@media(max-width:700px){.project{grid-template-columns:1fr}.art{min-height:11rem;order:-1}}
